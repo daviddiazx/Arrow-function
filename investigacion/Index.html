@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investigación</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="content">
+        <div class="head">
+        <h1>Diferencias entre function y arrow function</h1>
+        <p>En JavaScript existen fdos formas principales de declarar funciones: funciones tradicionales y funciones
+            flecha. Aunque ambas sirven para crear funciones, tienen diferencias importantes en su comportamiento y uso.
+        </p>
+        </div>
+        <div id="funcion">
+            <h3>function:</h3>
+            <p>Las funciones tradicionales son la forma clásica de definir funciones en JavaScript. Han estado presentes
+                desde las primeras versiones del lenguaje y siguen siendo muy utilizadas</p>
+            <h5>Características principales</h5>
+            <ul>
+                <li>Se declaran con la palabra clave "function".</li>
+                <li>Tienen su propio this, que depende de cómo se llame la función.</li>
+                <li>Son ideales para métodos de objetos y clases.</li>
+            </ul>
+            <h5>Se utilizan cuando:</h5>
+            <ul>
+                <li>Usar this correctamente en un objeto.</li>
+                <li>Crear constructores</li>
+                <li>Acceder a arguments</li>
+                <li>Mantener compatibilidad con código antiguo</li>
+            </ul>
+
+        </div>
+        <div class="arrow function">
+
+            <h3>arrow function (=>):</h3>
+            <p>Las funciones tradicionales son la forma clásica de definir funciones en JavaScript. Han estado presentes
+                desde las primeras versiones del lenguaje y siguen siendo muy utilizadas</p>
+            <h5>Características</h5>
+            <ul>
+                <li>Utilizan el símbolo => para su declaración.</li>
+                <li>No tienen su propio this; heredan el this del contexto en el que fueron creadas.</li>
+                <li>No pueden actuar como constructores.</li>
+                <li>No cuentan con el objeto arguments.</li>
+                <li>Permiten un retorno implícito cuando la función es de una sola línea.</li>
+            </ul>
+            <h5>Se utiliza cuando:</h5>
+            <ul>
+                <li>Quieres funciones cortas.</li>
+                <li>No necesitas un this propio</li>
+                <li>Buscas código más limpio y moderno.</li>
+            </ul>
+        </div>
+        <div class="conclusion">
+            <h3>Conclusión:</h3>
+            <p>Tanto las funciones tradicionales como las funciones flecha son herramientas esenciales en JavaScript. Las funciones tradicionales son más adecuadas cuando se necesita manejar el contexto this, usar constructores o acceder a los argumentos. Por otro lado, las arrow functions ofrecen una forma más moderna y concisa de escribir funciones, siendo ideales para operaciones simples y callbacks.
+Comprender las diferencias entre ambas permite escribir código más claro, eficiente y adecuado a cada situación.</p>
+        </div>
+    </div>
+
+</body>
+
+</html>

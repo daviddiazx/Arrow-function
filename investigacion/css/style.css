@@ -1,0 +1,23 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(233deg, rgba(0, 0, 255, 0.535),rgba(0, 128, 0, 0.678),rgba(255, 255, 0, 0.364));
+}
+
+.content{
+    display: grid;
+    background-color: rgba(240, 248, 255, 0.437);
+    border-radius: 9px;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 15px;
+}
+
+.head{
+    grid-column: 1/3;
+}
+
+.conclusion{
+    grid-column: 1/3;
+}
